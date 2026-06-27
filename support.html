@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CoderPulse — Support</title>
+<style>
+body { font: 16px/1.7 -apple-system, system-ui, "Segoe UI", Roboto, "PingFang SC", sans-serif; max-width: 720px; margin: 0 auto; padding: 40px 20px 80px; color: #1c1c1e; background: #fff; }
+@media (prefers-color-scheme: dark) { body { color: #e6e6ea; background: #111114; } a { color: #6ea8ff; } }
+h1 { font-size: 26px; } h2 { font-size: 17px; margin-top: 1.8em; }
+code { font-family: ui-monospace, Menlo, monospace; font-size: .9em; }
+hr { border: none; border-top: 1px solid rgba(128,128,128,.25); margin: 3em 0; }
+</style>
+</head>
+<body>
+
+<h1>CoderPulse — Support</h1>
+<p>CoderPulse is a menu-bar companion for indie developers: a daily App Store sales digest, plus real-time alerts for new reviews and app review-status changes. It connects directly to Apple with your own API key — no servers, nothing uploaded.</p>
+
+<h2>How do I connect my account?</h2>
+<p>In App Store Connect → Users and Access → Integrations → App Store Connect API, generate a Team Key with the Admin (or Finance) role. Download the .p8 file and note the Key ID and the Issuer ID. Enter all three in CoderPulse. Make sure it's an App Store Connect API key, not an APNs push key.</p>
+
+<h2>Why is the sales data "yesterday's"?</h2>
+<p>Apple's Sales and Trends reports are generated next-day (around 8am Pacific). This is an Apple-side constraint for all tools — CoderPulse delivers it as a clean daily morning digest.</p>
+
+<h2>I don't have an API key — can I try it first?</h2>
+<p>Yes. CoderPulse starts in Demo mode with representative sample data, so you can explore the whole interface before connecting.</p>
+
+<h2>Sales data isn't showing up</h2>
+<p>The sales digest needs your Vendor Number (in App Store Connect → Sales and Trends, top-left) and an API key with the Admin or Finance role. Reviews and review-status work with lower-privilege keys, but sales reports require Admin/Finance.</p>
+
+<h2>Is my API key safe?</h2>
+<p>Your key is stored only in your device's Keychain and is never uploaded. The app talks only to Apple's official API. See our <a href="privacy.html">Privacy Policy</a>.</p>
+
+<h2>Using it on more than one device</h2>
+<p>Your account can sync across your devices via iCloud Keychain (end-to-end encrypted). On a second device, the onboarding screen offers "Restore account from iCloud".</p>
+
+<h2>Contact</h2>
+<p>Need help or have feedback? Email <a href="mailto:hanlinrengg@gmail.com">hanlinrengg@gmail.com</a>.</p>
+
+<hr>
+
+<h1>CoderPulse — 支持</h1>
+<p>CoderPulse 是面向独立开发者的菜单栏助手：每日 App Store 销量早报，以及新评论、审核状态变化的实时警报。用你自己的 API 密钥直连苹果——无服务器、不上传任何数据。</p>
+
+<h2>如何接入账号？</h2>
+<p>在 App Store Connect →「用户与访问 → 集成 → App Store Connect API」生成一把角色为 Admin（或财务 Finance）的团队密钥。下载 .p8 文件，记下 Key ID 和 Issuer ID，在 CoderPulse 中填入这三项。请确认是「App Store Connect API」密钥，而不是推送（APNs）密钥。</p>
+
+<h2>为什么销量是「昨天」的？</h2>
+<p>苹果的销售与趋势报告是隔日生成（约太平洋时间早上 8 点）。这是苹果侧对所有工具的统一限制——CoderPulse 因此把它做成每天早晨的销量早报。</p>
+
+<h2>没有 API 密钥能先体验吗？</h2>
+<p>可以。CoderPulse 启动即进入 Demo 模式、展示示例数据，接入前即可体验完整界面。</p>
+
+<h2>销量数据不显示</h2>
+<p>销量早报需要你的供应商编号（在 App Store Connect →「销售和趋势」左上角），以及角色为 Admin 或 Finance 的密钥。评论与审核状态用较低权限密钥即可，但销量报表需 Admin/Finance。</p>
+
+<h2>我的密钥安全吗？</h2>
+<p>你的密钥只存于设备钥匙串，绝不上传；App 仅与苹果官方 API 通信。详见<a href="privacy.html">隐私政策</a>。</p>
+
+<h2>在多台设备上使用</h2>
+<p>你的账号可经 iCloud 钥匙串（端到端加密）在多设备间同步。在第二台设备上，接入向导会出现「从 iCloud 恢复账号」。</p>
+
+<h2>联系方式</h2>
+<p>需要帮助或反馈，请邮件联系 <a href="mailto:hanlinrengg@gmail.com">hanlinrengg@gmail.com</a>。</p>
+
+</body>
+</html>
